@@ -1,3 +1,3 @@
 # Files
 
-- [Spec-driven development workflow](spec-driven-workflow.md) - How features of Barnacle Maps are specified, planned, tested and built with GitHub Spec Kit and the project's Claude Code skills, and where each feature's artifacts live.
+- [Spec-driven development workflow](spec-driven-workflow.md) - How features of Barnacle Maps are specified, planned, tested and built by the AI software factory, the Claude Code skills in the repo, and where each feature's artifacts live.

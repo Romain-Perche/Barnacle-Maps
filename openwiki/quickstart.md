@@ -37,7 +37,7 @@ There is no build step and nothing to install: Leaflet comes from a CDN. Geoloca
 - `src/geo.js`: pure, unit-tested helpers (URLs, parsing, route choice, stops, pleasure maths).
 - `styles.css`: panel and controls.
 - `test/`: Node unit tests. `tests/ai/`: browser scenarios for an AI tester.
-- `specs/`, `.specify/`, `.claude/skills/`: the spec-driven workflow.
+- `specs/`, `.claude/skills/`: the spec-driven workflow.
 
 For how data moves between the browser and the services, see [dataflow/DATAFLOW.md](../dataflow/DATAFLOW.md).
 

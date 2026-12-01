@@ -45,4 +45,4 @@ Current files cover the bike feature: `us1-cycling-routes.md` (selector, bike ro
 
 ## Where tests come from
 
-The `write-tests` skill writes both kinds of tests for each feature and records them as tasks in `specs/<feature>/tasks.md`. See [Spec-driven development workflow](../development/spec-driven-workflow.md).
+The factory's Build step writes both kinds of tests for each feature, following the test tasks its Plan step wrote in `specs/<feature>/tasks.md`. See [Spec-driven development workflow](../development/spec-driven-workflow.md).
